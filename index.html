@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Karthik V — Software Engineer</title>
+<meta name="description" content="Karthik V — Software Engineer, AI enthusiast, and IoT developer building scalable software, intelligent AI applications, and connected systems.">
+<meta name="keywords" content="Karthik V, Karthik Portfolio, Software Engineer Portfolio, AI Developer, IoT Developer, Java Developer">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<!-- Lucide Icons (renders SVGs locally to bypass font CORS blocking on file:// URL load) -->
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.400.0/dist/umd/lucide.min.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="bg-ambient"></div>
+<div class="bg-grid"></div>
+<div class="noise"></div>
+
+<!-- NAV -->
+<nav class="nav" id="nav">
+  <a href="#home" class="nav-logo"><span class="dot"></span>Karthik V</a>
+  <div class="nav-links" id="navLinks">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#github">GitHub</a>
+    <a href="#contact">Contact</a>
+    <a href="karthik_resume_A.pdf" class="btn-nav always mobile-only" download style="margin-top:8px;">Resume</a>
+  </div>
+  <div class="nav-cta">
+    <a href="karthik_resume_A.pdf" class="btn-nav" download>Resume</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+      <i data-lucide="menu" class="icon-menu"></i>
+      <i data-lucide="x" class="icon-close" style="display: none;"></i>
+    </button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow availability-badge"><span class="pulse"></span>Status: Active Search — 1 spot open for Q3/Q4 2026</span>
+        <h1>Building intelligent<br>systems with <span class="grad">purpose.</span></h1>
+        <div class="hero-roles">&gt; <span id="typedRole"></span><span class="cursor"></span></div>
+        <p class="lead">I'm Karthik V, a Computer Science &amp; IoT engineering student who builds scalable software, intelligent AI applications, and connected hardware systems — while training daily to become a world-class engineer.</p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary btn-pulse"><i data-lucide="layers"></i>View Projects</a>
+          <a href="karthik_resume_A.pdf" class="btn btn-glass" download><i data-lucide="download"></i>Download Resume</a>
+          <a href="#contact" class="btn btn-glass"><i data-lucide="send"></i>Contact Me</a>
+        </div>
+        <div class="hero-socials">
+          <a class="social-btn text-btn" href="https://github.com/karthik-03tech" target="_blank" rel="noopener" aria-label="GitHub"><i data-lucide="github"></i>GitHub</a>
+          <a class="social-btn text-btn" href="https://www.linkedin.com/in/karthik-v-a4a7b62a3" target="_blank" rel="noopener" aria-label="LinkedIn"><i data-lucide="linkedin"></i>LinkedIn</a>
+          <a class="social-btn text-btn" href="mailto:karthikv3443@gmail.com" aria-label="Email"><i data-lucide="mail"></i>Email</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="portrait-card">
+          <img src="karthik.jpeg" alt="Karthik V portrait">
+          <div class="tag-chip"><i data-lucide="map-pin"></i>Erode, India</div>
+          <div class="status-chip">
+            <div class="ring"><i data-lucide="zap"></i></div>
+            <div>
+              <div class="label">CURRENTLY FOCUSED ON</div>
+              <div class="value" id="focusWord">Generative AI</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Impact Stats / Credibility Metrics -->
+    <div class="hero-stats glass reveal">
+      <div class="stat-item">
+        <span class="stat-num">100+</span>
+        <span class="stat-lbl">DSA Problems Solved</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">5+</span>
+        <span class="stat-lbl">IoT &amp; ML Prototypes</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">100%</span>
+        <span class="stat-lbl">Daily Coding Streak</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">3+</span>
+        <span class="stat-lbl">Tech Certifications</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section-pad" id="about">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-eyebrow">01 — About</span>
+      <h2>Engineer in training. Builder by habit.</h2>
+    </div>
+    <div class="about-wrap">
+      <div class="about-text reveal">
+        <p>I'm a final-stretch <strong>B.E. Computer Science &amp; Engineering (IoT)</strong> student at Nandha Engineering College, Erode — currently sharpening my fundamentals in <strong>Java, Data Structures &amp; Algorithms</strong>, and pushing further into <strong>AI, Machine Learning, Generative AI, AI Agents, and RAG</strong>.</p>
+        <p>My work sits at the intersection of software and hardware: I've built a real-time <strong>IoT monitoring system</strong>, a <strong>sales forecasting model</strong>, and a habit-focused mobile app — each one a small proof that I can take an idea from a real problem to a working prototype.</p>
+        <p>Outside the editor, I train with the same discipline I bring to code — daily fitness and competitive volleyball keep my focus sharp. Long term, I'm building toward a role at a top product company, and eventually, products and startups of my own.</p>
+      </div>
+      <div class="about-facts reveal">
+        <div class="fact-card glass">
+          <i data-lucide="graduation-cap"></i>
+          <h4>Education</h4>
+          <p>B.E. CSE (IoT), Nandha Engineering College — Class of 2027</p>
+        </div>
+        <div class="fact-card glass">
+          <i data-lucide="brain"></i>
+          <h4>Focus Areas</h4>
+          <p>AI Agents, RAG, Machine Learning, MERN Stack</p>
+        </div>
+        <div class="fact-card glass">
+          <i data-lucide="dumbbell"></i>
+          <h4>Discipline</h4>
+          <p>Daily fitness training and competitive volleyball</p>
+        </div>
+        <div class="fact-card glass">
+          <i data-lucide="rocket"></i>
+          <h4>Goal</h4>
+          <p>Top product company → impactful AI-driven products</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="section-pad" id="skills">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-eyebrow">02 — Skills</span>
+      <h2>What I work with</h2>
+      <p>A practical toolkit spanning programming, AI, IoT, and the tools I use to ship work end to end.</p>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-cat glass reveal">
+        <div class="icon"><i data-lucide="code"></i></div>
+        <h4>Programming</h4>
+        <div class="skill-tags"><span>Java</span><span>Python</span><span>JavaScript</span><span>HTML</span><span>CSS</span></div>
+      </div>
+      <div class="skill-cat glass reveal">
+        <div class="icon"><i data-lucide="globe"></i></div>
+        <h4>Web &amp; Frameworks</h4>
+        <div class="skill-tags"><span>React</span><span>MERN</span><span>Firebase</span></div>
+      </div>
+      <div class="skill-cat glass reveal">
+        <div class="icon"><i data-lucide="bot"></i></div>
+        <h4>AI &amp; ML</h4>
+        <div class="skill-tags"><span>Machine Learning</span><span>Generative AI</span><span>AI Agents</span><span>RAG</span></div>
+      </div>
+      <div class="skill-cat glass reveal">
+        <div class="icon"><i data-lucide="cpu"></i></div>
+        <h4>IoT &amp; Systems</h4>
+        <div class="skill-tags"><span>IoT</span><span>Sensor Systems</span><span>System Design</span></div>
+      </div>
+      <div class="skill-cat glass reveal">
+        <div class="icon"><i data-lucide="wrench"></i></div>
+        <h4>Tools</h4>
+        <div class="skill-tags"><span>Git</span><span>GitHub</span><span>VS Code</span></div>
+      </div>
+      <div class="skill-cat glass reveal">
+        <div class="icon"><i data-lucide="palette"></i></div>
+        <h4>Creative</h4>
+        <div class="skill-tags"><span>Canva</span><span>DaVinci Resolve</span><span>Adobe Lightroom</span></div>
+      </div>
+      <div class="skill-cat glass reveal">
+        <div class="icon"><i data-lucide="clipboard-check"></i></div>
+        <h4>Problem Solving</h4>
+        <div class="skill-tags"><span>DSA</span><span>LeetCode</span><span>System Thinking</span></div>
+      </div>
+      <div class="skill-cat glass reveal">
+        <div class="icon"><i data-lucide="megaphone"></i></div>
+        <h4>Other</h4>
+        <div class="skill-tags"><span>SEO</span><span>Communication</span></div>
+      </div>
+    </div>
+
+    <div class="marquee-wrap reveal" style="margin-top:20px;">
+      <div class="marquee" id="marquee"></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="section-pad" id="projects">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-eyebrow">03 — Projects</span>
+      <h2>Things I've built</h2>
+      <p>A mix of mobile, IoT, and applied ML — each one shipped to solve a specific, real problem.</p>
+    </div>
+    <div class="projects-grid">
+
+      <div class="project-card glass reveal">
+        <div class="project-thumb"><span class="project-badge">MOBILE APP</span><i data-lucide="timer"></i></div>
+        <div class="project-body">
+          <h4>WakeUp Pro</h4>
+          <p>A smart alarm app that makes you answer questions before you can dismiss the alarm — built to cut oversleeping and improve morning alertness.</p>
+          <div class="project-stack"><span>Mobile Dev</span><span>UX Design</span><span>Java</span></div>
+          <div class="project-links">
+            <a href="https://github.com/karthik-03tech" target="_blank" rel="noopener"><i data-lucide="github"></i>Code</a>
+            <a href="#" class="disabled"><i data-lucide="external-link"></i>Demo</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card glass reveal">
+        <div class="project-thumb"><span class="project-badge">IOT · FEB 2025</span><i data-lucide="droplet"></i></div>
+        <div class="project-body">
+          <h4>IV Bag Monitoring System</h4>
+          <p>An IoT-based real-time monitoring system using sensors and actuators, built as a working prototype for continuous IV fluid level tracking.</p>
+          <div class="project-stack"><span>IoT</span><span>Sensors</span><span>Embedded Systems</span></div>
+          <div class="project-links">
+            <a href="https://github.com/karthik-03tech" target="_blank" rel="noopener"><i data-lucide="github"></i>Code</a>
+            <a href="#" class="disabled"><i data-lucide="external-link"></i>Demo</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card glass reveal">
+        <div class="project-thumb"><span class="project-badge">DATA · FEB 2025</span><i data-lucide="trending-up"></i></div>
+        <div class="project-body">
+          <h4>Sales Prediction System</h4>
+          <p>Analyzed historical sales datasets and built a predictive model for sales forecasting, contributing to a technical paper documenting the findings.</p>
+          <div class="project-stack"><span>Python</span><span>ML</span><span>Data Analysis</span></div>
+          <div class="project-links">
+            <a href="https://github.com/karthik-03tech" target="_blank" rel="noopener"><i data-lucide="github"></i>Code</a>
+            <a href="#" class="disabled"><i data-lucide="external-link"></i>Demo</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card glass reveal" style="border: 1px solid rgba(139, 92, 246, 0.35); position: relative; overflow: hidden;">
+        <div class="active-pulse-container">
+          <span class="active-pulse-dot"></span>
+          <span class="active-pulse-text">ACTIVE BUILD</span>
+        </div>
+        <div class="project-thumb" style="background:linear-gradient(135deg, rgba(139,92,246,0.22), rgba(6,182,212,0.15));"><span class="project-badge" style="background: var(--accent); color: #fff;">IN PROGRESS</span><i data-lucide="sparkles" style="text-shadow: 0 0 15px var(--accent);"></i></div>
+        <div class="project-body">
+          <h4>Next: Applied AI Agent &amp; RAG</h4>
+          <p>Developing a multi-agent framework featuring semantic routing, advanced embeddings, and vector databases (LlamaIndex/LangChain).</p>
+          <div class="project-stack"><span>AI Agents</span><span>RAG</span><span>Vector DB</span><span>Python</span></div>
+          
+          <div class="zeigarnik-meter">
+            <div class="zeigarnik-header">
+              <span class="zeigarnik-lbl"><i data-lucide="loader" class="animate-spin"></i> Core Engine Progress</span>
+              <span class="zeigarnik-val">80%</span>
+            </div>
+            <div class="zeigarnik-bar-bg">
+              <div class="zeigarnik-bar" style="width: 80%;"></div>
+            </div>
+            <span class="zeigarnik-desc">Milestone: Semantic Routing Engine (Complete). Next: Agent memory integration.</span>
+          </div>
+
+          <div class="project-links">
+            <a href="https://github.com/karthik-03tech" target="_blank" rel="noopener"><i data-lucide="github"></i>Follow Live Commits</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE / JOURNEY -->
+<section class="section-pad" id="experience">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-eyebrow">04 — Journey</span>
+      <h2>Experience &amp; coding journey</h2>
+    </div>
+    <div class="about-wrap" style="align-items:start;">
+      <div class="reveal">
+        <div class="timeline">
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <h4>B.E. Computer Science &amp; Engineering (IoT)</h4>
+            <span class="tl-meta">NANDHA ENGINEERING COLLEGE · GRADUATING 2027</span>
+            <p>Coursework and self-driven projects spanning software engineering, IoT systems, and applied AI.</p>
+          </div>
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <h4>Freelance Content &amp; Video Editing</h4>
+            <span class="tl-meta">FREELANCE</span>
+            <p>Delivered freelance projects in digital content creation and video editing using Canva and DaVinci Resolve.</p>
+          </div>
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <h4>Workshops &amp; Technical Events</h4>
+            <span class="tl-meta">ONGOING</span>
+            <p>Participated in technical workshops, seminars, and industry-focused events to stay close to how real products get built.</p>
+          </div>
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <h4>Daily DSA &amp; System Design Practice</h4>
+            <span class="tl-meta">ONGOING</span>
+            <p>Working through Java, Data Structures &amp; Algorithms, and LeetCode consistently to build interview-ready problem-solving skill.</p>
+          </div>
+        </div>
+      </div>
+      <div class="disc-grid reveal" style="grid-template-columns:1fr; gap:16px;">
+        <div class="disc-card glass">
+          <i data-lucide="award"></i>
+          <h4>Volleyball</h4>
+          <p>Competitive play that keeps me sharp under pressure — reading the game fast translates directly to debugging under a deadline.</p>
+        </div>
+        <div class="disc-card glass">
+          <i data-lucide="dumbbell"></i>
+          <h4>Fitness Discipline</h4>
+          <p>A daily training habit — the same consistency I try to bring to shipping code and learning new systems.</p>
+        </div>
+        <div class="disc-card glass">
+          <i data-lucide="sprout"></i>
+          <h4>Startup Mindset</h4>
+          <p>I treat every project as a small product: define the problem, ship something real, then iterate.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GITHUB -->
+<section class="section-pad" id="github">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-eyebrow">05 — GitHub</span>
+      <h2>Live from GitHub</h2>
+      <p>Pulled directly from the GitHub API — reflects my real activity, not a snapshot.</p>
+    </div>
+    <div class="gh-panel glass reveal">
+      <div class="gh-head">
+        <div class="gh-user" id="ghUser">
+          <div class="gh-loading">Loading GitHub profile…</div>
+        </div>
+        <a href="https://github.com/karthik-03tech" target="_blank" rel="noopener" class="btn btn-glass" style="padding:10px 18px; font-size:13px;"><i data-lucide="github"></i>View Profile</a>
+      </div>
+      <div class="gh-stats-row" id="ghStats"></div>
+      <div class="gh-repos" id="ghRepos">
+        <div class="gh-loading">Loading pinned-style repositories…</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section-pad" id="contact">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-eyebrow">06 — Contact</span>
+      <h2>Let's build something</h2>
+      <p>Open to Software Engineering roles, internships, and collaborations. Recruiters and collaborators — reach out below and it'll land straight in my inbox.</p>
+    </div>
+    <div class="contact-wrap">
+      <div class="contact-info glass reveal">
+        <a class="contact-row" href="mailto:karthikv3443@gmail.com">
+          <div class="ic"><i data-lucide="mail"></i></div>
+          <div><h5>Email</h5><p>karthikv3443@gmail.com</p></div>
+        </a>
+        <a class="contact-row" href="https://github.com/karthik-03tech" target="_blank" rel="noopener">
+          <div class="ic"><i data-lucide="github"></i></div>
+          <div><h5>GitHub</h5><p>github.com/karthik-03tech</p></div>
+        </a>
+        <a class="contact-row" href="https://www.linkedin.com/in/karthik-v-a4a7b62a3" target="_blank" rel="noopener">
+          <div class="ic"><i data-lucide="linkedin"></i></div>
+          <div><h5>LinkedIn</h5><p>/in/karthik-v-a4a7b62a3</p></div>
+        </a>
+        <div class="contact-row">
+          <div class="ic"><i data-lucide="map-pin"></i></div>
+          <div><h5>Location</h5><p>Erode, Tamil Nadu, India</p></div>
+        </div>
+      </div>
+      <form class="contact-form glass reveal" id="contactForm">
+        <!-- Goal-Gradient Progress Tracker -->
+        <div class="form-progress-container">
+          <div class="form-progress-bar-bg">
+            <div class="form-progress-bar" id="formProgress"></div>
+          </div>
+          <div class="form-checklist">
+            <span class="checklist-item" id="chkName">
+              <i data-lucide="circle" class="chk-unlocked"></i>
+              <i data-lucide="check-circle-2" class="chk-locked"></i>
+              Name entered
+            </span>
+            <span class="checklist-item" id="chkEmail">
+              <i data-lucide="circle" class="chk-unlocked"></i>
+              <i data-lucide="check-circle-2" class="chk-locked"></i>
+              Valid Email
+            </span>
+            <span class="checklist-item" id="chkSubject">
+              <i data-lucide="circle" class="chk-unlocked"></i>
+              <i data-lucide="check-circle-2" class="chk-locked"></i>
+              Subject set
+            </span>
+            <span class="checklist-item" id="chkMessage">
+              <i data-lucide="circle" class="chk-unlocked"></i>
+              <i data-lucide="check-circle-2" class="chk-locked"></i>
+              Message drafted
+            </span>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field"><label>Your name</label><input type="text" id="cfName" required placeholder="Jane Recruiter"></div>
+          <div class="field"><label>Your email</label><input type="email" id="cfEmail" required placeholder="jane@company.com"></div>
+        </div>
+        <div class="field full" style="margin-bottom:14px;"><label>Subject</label><input type="text" id="cfSubject" required placeholder="Software Engineering opportunity"></div>
+        <div class="field full" style="margin-bottom:14px;"><label>Message</label><textarea id="cfMessage" required placeholder="Tell me a bit about the role or what you'd like to discuss…"></textarea></div>
+        <button type="submit" class="btn btn-primary form-submit btn-pulse"><i data-lucide="send"></i>Send Message</button>
+        <p class="form-note">This opens your email app with the message pre-filled, addressed to karthikv3443@gmail.com — nothing is stored or sent through this site.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container footer-wrap">
+    <p>© <span id="year"></span> Karthik V. Built with intent.</p>
+    <div class="footer-socials">
+      <a class="social-btn" href="https://github.com/karthik-03tech" target="_blank" rel="noopener"><i data-lucide="github"></i></a>
+      <a class="social-btn" href="https://www.linkedin.com/in/karthik-v-a4a7b62a3" target="_blank" rel="noopener"><i data-lucide="linkedin"></i></a>
+      <a class="social-btn" href="mailto:karthikv3443@gmail.com"><i data-lucide="mail"></i></a>
+    </div>
+  </div>
+</footer>
+
+<div class="to-top" id="toTop"><i data-lucide="arrow-up"></i></div>
+
+<script src="script.js"></script>
+</body>
+</html>
